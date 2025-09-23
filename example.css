@@ -1,0 +1,15 @@
+#transform{
+    width: 100px;
+    height: 200px;
+    background-color: brown;
+    /* transform: translate(20px, 40px); */
+    /* transform: rotate(360deg); */
+    transition: width 2s, height 2s;
+    display: block;
+}
+
+#transform:hover{
+    /* transform: scale(2); */
+    width: 20px;
+    height: 10px;
+}
